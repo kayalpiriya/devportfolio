@@ -1,0 +1,240 @@
+body, html {
+  margin: 0;
+  padding-top: 100px; 
+  height: 100vh;       /* full viewport height */
+
+}
+
+nav {
+  position: fixed;        
+  top: 0;
+  right: 0;
+  width: 100%;           
+  display: flex;
+  justify-content: flex-end;  
+  padding: 15px 30px;     
+  background-color: #f8f9fa; 
+           
+  
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 100px;
+  margin: 0;
+  padding: 0;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 40vh;        
+  background-color: blue;   
+  color: white;
+  text-align: center;
+  gap: 20px;
+  border-radius: 8px;       
+  margin: 20px auto;        
+  width: 100%;               
+}
+
+
+.homee{
+ 
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;      
+    min-height: 40vh;        
+    background-color: blue;   
+    color: white;
+    text-align: center;
+    gap: 20px;
+    border-radius: 8px;       
+    margin: 20px auto;        
+    width: 160%;               
+  }
+  
+  
+  .homee{
+   
+    text-align: center;
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    box-sizing: border-box;
+    color: black;
+  
+  }
+  .card{
+    background: white;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    border: 1px solid black;
+  
+  }
+  .icon{
+    color: rgb(26, 26, 238);
+  }
+  gap: 30px;
+  padding: 40px;
+  box-sizing: border-box;
+  color: black;
+
+}
+.card{
+  background: white;
+  padding: 20px;
+  text-align: center;
+  width: 300px;
+  border: 1px solid black;
+
+}
+.icon{
+  color: rgb(26, 26, 238);
+}
+.foot{
+  display: flex;
+  gap: 60px;
+  justify-content: space-between; 
+  flex-wrap: wrap;                
+  padding: 20px;
+  background-color: #f8f8f8;
+width: 100%;
+}
+
+.copyright{
+  text-align: center;
+}
+
+
+.users {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.user {
+  width: 400px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+ 
+ 
+}
+
+.team{
+  text-align: center;
+}
+.btn{
+  background-color: #007bff;   /* Blue */
+  color: white; 
+}
+
+.back{
+  text-align: center;
+}
+.details-box{
+  
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  display: flex;              /* Image left, text right */
+  flex-direction: row;        /* ✅ row = image left, text right */
+  align-items: flex-start;    /* Top-align */
+  gap: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  }
+  .details-text{
+    flex: 1;
+    display: flex;
+    flex-direction: column;   /* ✅ text vertical (name → course → about) */
+    justify-content: flex-start;
+  }
+  .skills{
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  }
+
+  .featured{
+    text-align: center;
+  }
+
+  .featureee{
+display: flex;
+gap: 0px;
+  }
+
+.commerce{
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 5px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+background-color: #fff;
+}
+.btunn{
+  background-color: #007bff;   /* Blue */
+  color: white; 
+  width: 100%;
+}
+
+.portfolio{
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 5px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+background-color: #fff;
+}
+
+
+
+
+
+.contact{
+  text-align: center;
+}
+
+.formm{
+  border: 2px solid #ccc;  /* Box border */
+  padding: 20px;           /* Space inside box */
+  max-width: 400px;        /* Box width */
+  margin: 20px auto;
+  border-bottom: black;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.butt{
+  background-color: #007bff;   /* Blue */
+  color: white; 
+  width: 100%;
+}
